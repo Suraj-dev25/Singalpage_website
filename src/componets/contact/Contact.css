@@ -1,0 +1,66 @@
+#Contact {
+    margin: 0 auto;
+    min-height: calc(100vh - 5rem);
+    width: 100vw;
+    max-width: 75rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+
+.ContactHead {
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.ContactDesc {
+    font-weight: 300;
+    font-size: 1rem;
+    max-width: 50rem;
+    margin-bottom: 1rem;
+}
+
+.ContactForm{
+    margin: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 90vw;
+    max-width: 60rem;
+}
+
+.name, .email, .msg{
+    font-size: medium;
+    width: 100%;
+    max-width: 40rem;
+    margin: 0.5rem;
+    padding: 0.5rem 1rem;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    background: rgb(40, 40, 40);
+}
+
+.submitbtn{
+    background-color: rgb(255, 255, 255);
+    border: none;
+    padding: 0.75rem  3.5rem;
+    margin-bottom: 1rem;
+}
+
+.social{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.socialLinks{
+    width: 2.5rem;
+    height: 2.5rem;
+    object-fit: cover;
+    margin: 0 0.75rem;
+}

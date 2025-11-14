@@ -1,0 +1,99 @@
+#Headersection {
+    height: calc(100vh - 5rem);
+    width: 100vw;
+    max-width: 75rem;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.bgimg {
+    position: absolute;
+    right: 0;
+    object-fit: cover;
+    z-index: -1;
+    top: 1rem;
+    height: 80vh;
+}
+
+
+.btn {
+    background-color: rgb(255, 255, 255);
+    border-radius: 50px;
+    padding: 0rem 2rem;
+    border: none;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+
+.btnimg {
+    width: 1rem;
+    height: 1rem;
+    object-fit: cover;
+    margin: 1rem;
+}
+
+.headertext {
+    width: 100vw;
+    height: 100vh;
+    font-weight: 600;
+    font-size: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.small {
+    font-size: 1.75rem;
+    font-weight: 100;
+}
+
+.title {
+    font-size: 3rem;
+}
+
+.surajbold {
+    color: rgb(252, 181, 59);
+}
+
+.para {
+    font-size: medium;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+
+@media screen and (max-width:840px) {
+    .bgimg {
+
+    right: -10vw;
+  
+}
+
+.headertext {
+ 
+    font-size: 10vw;
+
+}
+
+.small {
+    font-size: 4.5vw;
+    
+}
+
+
+}
+
+@media screen and (max-width:480px) {
+    .bgimg {
+
+    right: -20vw;
+  
+}
+
+
+
+
+}

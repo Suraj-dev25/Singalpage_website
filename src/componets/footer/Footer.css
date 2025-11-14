@@ -1,0 +1,10 @@
+.Footerinfo{
+    width: 100vw;
+    height: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(40, 40, 40);
+    font-size: medium;
+    font-weight: 300;
+}
